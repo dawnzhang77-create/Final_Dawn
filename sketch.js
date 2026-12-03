@@ -13,7 +13,7 @@ let spotY = [0.34, 0.27];
 let imgW, imgH, imgLeft, imgTop;
 
 function preload() {
-  bgImg = loadImage("Image 19.jpg");
+  bgImg = loadImage("Image 19.JPG");
   flyGif = loadImage("fly.GIF");
 }
 
